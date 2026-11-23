@@ -1,551 +1,156 @@
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=320&color=0:FF7A00,50:F59E0B,100:DC2626&text=KRISH%20VAGHASIYA&fontSize=60&fontAlignY=40&animation=twinkling&fontColor=ffffff"/>
-</p>
-
-<h1 align="center">🍥 HOKAGE COMMAND CENTER 🍥</h1>
-
-<h3 align="center">
-⚡ Frontend Shinobi • UI Architect • Creative Builder • Gamer ⚡
-</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&pause=1000&color=FF7A00&center=true&vCenter=true&width=900&lines=Hidden+Leaf+Village+Developer;Frontend+Shinobi;Three.js+Explorer;AI+Builder;Discord+Bot+Developer;Streaming+Platform+Creator;Future+Hokage+Of+The+Web"/>
-</p>
-
-<p align="center">`
-  
-  <img src="https://komarev.com/ghpvc/?username=krishvaghasiya705&label=Village+Visitors&color=FF7A00&style=for-the-badge"/>
-  <img src="https://img.shields.io/github/followers/krishvaghasiya705?style=for-the-badge&color=F59E0B"/>
-  <img src="https://img.shields.io/github/stars/krishvaghasiya705?style=for-the-badge&color=DC2626"/>
-</p>
-
----
-
-## 🍃 SHINOBI PROFILE
-
-| Attribute | Value |
-|------------|--------|
-| 👤 Name | Krish Vaghasiya |
-| 🍃 Village | Hidden Leaf Village |
-| 🏆 Rank | Hokage Candidate |
-| ⚡ Class | Frontend Shinobi |
-| 🎮 Side Quest | Gamer |
-| 🚀 Mission | Building Amazing Products |
-| 🔥 Chakra Type | React, Next.js, Three.js |
-| 🤖 Special Ability | AI & Automation |
-
----
-
-> 🍜 "A real shinobi never stops training. Every bug fixed, every project completed, and every skill learned is another step toward becoming Hokage."
-
----
-
-# ⚔️ SHINOBI CHAKRA ANALYSIS
 
 <div align="center">
 
-### 🟧 Frontend Ninjutsu
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101010,50:191919,100:242424&height=200&section=header&text=KRISH%20VAGHASIYA&fontSize=48&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=WEB%20DESIGNER%20%2F%20FRONTEND%20DEVELOPER&descSize=14&descAlignY=65&descColor=A0A0A0" width="100%" />
 
-████████████████████ 95%
+<a href="https://github.com/krishvaghasiya705">
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=18&duration=3500&pause=1200&color=9A9A9A&center=true&vCenter=true&width=650&lines=Designing+interfaces.+Building+experiences.;Focused+on+detail%2C+interaction+and+function.;Always+building.+Always+refining." alt="Typing animation" />
+</a>
 
-### 🟨 UI Genjutsu
+<br/>
 
-███████████████████░ 92%
-
-### 🟥 Three.js Mastery
-
-█████████████████░░░ 88%
-
-### 🟧 Creative Chakra
-
-████████████████████ 100%
-
-### 🟨 Gaming Power
-
-████████████████████ 100%
-
-### 🟥 AI Knowledge
-
-█████████████████░░░ 85%
-
-### 🟧 Coffee Energy
-
-████████████████████ 100%
+<a href="https://krish-vaghasiya.netlify.app">
+<img src="https://img.shields.io/badge/Portfolio-181818?style=flat&logo=vercel&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/krish-vaghasiya-b0a150366/">
+<img src="https://img.shields.io/badge/LinkedIn-181818?style=flat&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://x.com/krish_vagh19933">
+<img src="https://img.shields.io/badge/X-181818?style=flat&logo=x&logoColor=white" />
+</a>
+<a href="https://youtube.com/@krish-tv-705">
+<img src="https://img.shields.io/badge/YouTube-181818?style=flat&logo=youtube&logoColor=white" />
+</a>
 
 </div>
 
----
-
-## 🔥 CHAKRA ELEMENTS
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/🔥_Fire_Style-Frontend_Ninjutsu-FF7A00?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/⚡_Lightning_Style-Three.js-F59E0B?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/🌪️_Wind_Style-Creative_Design-DC2626?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/🌀_Chakra_Mode-AI_Projects-FF7A00?style=for-the-badge"/>
-
-</p>
+<br/>
 
 ---
 
-## 🍥 NINJA WAY
+<div align="center">
 
-```text
-Train.
-Build.
-Improve.
+### ABOUT
 
-Repeat.
+</div>
 
-No shortcuts.
-No excuses.
+I'm a web designer and frontend developer interested in the intersection of design and engineering.
 
-Only progress.
-```
+I build modern interfaces, interactive experiences and digital products with an emphasis on visual clarity, motion, usability and detail.
+
+Currently exploring creative development, AI-powered applications and better ways to build for the web.
 
 ---
 
+<div align="center">
 
-# 🏆 S-RANK MISSIONS COMPLETED
+### SELECTED WORK
 
-<p align="center">
+</div>
 
-<img src="https://img.shields.io/badge/S--Rank-AI_Chat_Platform-DC2626?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/S--Rank-AI_Image_Generator-FF7A00?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/S--Rank-Movie_Streaming_Platform-F59E0B?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/S--Rank-Music_Platform-DC2626?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/S--Rank-AI_Discord_Bots-FF7A00?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/S--Rank-Music_Discord_Bots-F59E0B?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/S--Rank-Discord_Manager_Bots-DC2626?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/S--Rank-Three.js_Experiences-FF7A00?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/S--Rank-GSAP_Websites-F59E0B?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/S--Rank-Lenis_Experiences-DC2626?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/S--Rank-Trading_Dashboards-FF7A00?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/S--Rank-Trading_Platforms-F59E0B?style=for-the-badge"/>
-
-</p>
-
----
-
-## 📜 MISSION LOG
-
-| Rank | Mission | Status |
-|--------|----------|---------|
-| 🏆 S-Rank | AI Chat Platform | ✅ Completed |
-| 🏆 S-Rank | AI Image Generation Platform | ✅ Completed |
-| 🏆 S-Rank | Movie Streaming Platform | ✅ Completed |
-| 🏆 S-Rank | Music Platform | ✅ Completed |
-| 🏆 S-Rank | AI Discord Bots | ✅ Completed |
-| 🏆 S-Rank | Music Discord Bots | ✅ Completed |
-| 🏆 S-Rank | Discord Manager Bots | ✅ Completed |
-| 🏆 S-Rank | Three.js Websites | ✅ Completed |
-| 🏆 S-Rank | GSAP Experiences | ✅ Completed |
-| 🏆 S-Rank | Lenis Websites | ✅ Completed |
-| 🏆 S-Rank | Trading Dashboards | ✅ Completed |
-| 🏆 S-Rank | Trading Projects | ✅ Completed |
-
----
-
-## 🎯 CURRENT ARC
-
-```text
-Main Character: Krish Vaghasiya
-
-Current Story Arc:
-━━━━━━━━━━━━━━━━━━━━━━
-
-Building Bigger Projects
-
-Learning New Skills
-
-Creating Better Experiences
-
-Exploring AI
-
-Mastering Frontend
-
-━━━━━━━━━━━━━━━━━━━━━━
-```
-
----
-
-> ⚡ "Every completed project is another mission cleared on the road to Hokage."
-
----
-
-
-# 🌳 SHINOBI SKILL TREE
-
-```text
-🍥 FRONTEND PATH
-│
-├── HTML
-├── CSS
-├── SCSS
-├── Tailwind CSS
-├── JavaScript
-├── React
-├── Next.js
-├── GSAP
-├── Lenis
-└── Three.js
-
-🔥 BACKEND PATH
-│
-├── Node.js
-├── Express.js
-├── Firebase
-├── Supabase
-└── REST APIs
-
-🎨 DESIGN PATH
-│
-├── UI Design
-├── UX Design
-├── Figma
-├── Photoshop
-└── Design Systems
-
-🤖 AI PATH
-│
-├── AI Chat Applications
-├── AI Image Generation
-├── AI Integrations
-└── Automation
-
-🎮 DISCORD PATH
-│
-├── AI Bots
-├── Music Bots
-├── Manager Bots
-└── Community Tools
-
-📈 TRADING PATH
-│
-├── Trading Dashboards
-├── Market Interfaces
-├── Data Visualization
-└── Analytics
-```
-
----
-
-# ⚡ CHAKRA ARSENAL
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,sass,tailwind,js,ts,react,nextjs,nodejs,express,mongodb,firebase,supabase,threejs,git,github,figma,vscode,photoshop"/>
-</p>
-
----
-
-## 🥷 MASTERED JUTSUS
-
-<table align="center">
+<table>
 <tr>
-<td align="center">🍥 Frontend Ninjutsu</td>
-<td align="center">⚡ React Rasengan</td>
-<td align="center">🔥 Next.js Release</td>
+<td width="50%" valign="top">
+
+### WatchFam
+
+A streaming platform exploring content discovery, viewing experiences and modern entertainment interfaces.
+
+[Explore project](https://watchfam-stream.netlify.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### Brahma AI
+
+An AI-powered assistant project exploring conversational interfaces, integrations and interactive experiences.
+
+[Explore project](https://brahma-ai.netlify.app/)
+
+</td>
 </tr>
 
 <tr>
-<td align="center">🌪️ Three.js Style</td>
-<td align="center">🎨 UI Genjutsu</td>
-<td align="center">🤖 AI Summoning</td>
-</tr>
+<td width="50%" valign="top">
 
-<tr>
-<td align="center">🎮 Discord Control</td>
-<td align="center">📈 Trading Vision</td>
-<td align="center">⚔️ Open Source Path</td>
+### Portfolio
+
+A collection of design work, frontend projects and creative experiments.
+
+[Explore portfolio](https://krish-vaghasiya.netlify.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### Open Experiments
+
+Exploring interaction design, animation, creative coding and ideas through independent projects.
+
+[Browse repositories](https://github.com/krishvaghasiya705?tab=repositories)
+
+</td>
 </tr>
 </table>
 
 ---
 
-## 🍃 SHINOBI SPECIALITIES
+<div align="center">
 
-🟧 Building Modern Interfaces
+### TECHNOLOGIES
 
-🟨 Creating Interactive Experiences
+<img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,tailwind,threejs,nodejs,express,firebase,supabase,git,github,figma,vscode&theme=dark&perline=9" />
 
-🟥 Developing AI Applications
-
-🟧 Designing Clean UI Systems
-
-🟨 Building Discord Bots
-
-🟥 Creating Streaming Platforms
-
-🟧 Working with Three.js & GSAP
+</div>
 
 ---
 
-## 🌀 CHAKRA MODES UNLOCKED
+<div align="center">
 
-🏆 Sage Mode → Frontend Development
+### GITHUB OVERVIEW
 
-🏆 Rasengan Mode → React Ecosystem
+<img src="https://github-readme-stats.vercel.app/api?username=krishvaghasiya705&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" width="48%" />
 
-🏆 Kurama Mode → Creative Thinking
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishvaghasiya705&layout=compact&hide_border=true&theme=transparent&langs_count=6" width="48%" />
 
-🏆 Hokage Mode → Product Building
+<br/><br/>
 
-🏆 Six Paths Mode → Learning Anything Required
+<img src="https://streak-stats.demolab.com?user=krishvaghasiya705&hide_border=true&theme=transparent" width="70%" />
 
----
-
-> "A shinobi's true strength isn't measured by power. It's measured by how much they continue to grow."
+</div>
 
 ---
 
+<div align="center">
 
-# 📊 HOKAGE ANALYTICS DASHBOARD
+### CONTRIBUTION ACTIVITY
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF7A00,100:DC2626&height=60&section=header&text=Village%20Records&fontSize=28&fontColor=ffffff"/>
-</p>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=krishvaghasiya705&bg_color=00000000&color=888888&line=999999&point=FFFFFF&area=true&area_color=777777&hide_border=true" width="100%" />
 
----
-
-## 📜 SHINOBI RECORD
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=krishvaghasiya705&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&rank_icon=github&cache_seconds=86400"
-    alt="GitHub Stats"
-    width="100%"
-  />
-</p>
+</div>
 
 ---
 
-## 🔥 CHAKRA STREAK
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=krishvaghasiya705&theme=radical&hide_border=true"/>
-</p>
-
----
-
-## 🧠 NINJUTSU DISTRIBUTION
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishvaghasiya705&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&langs_count=8&cache_seconds=86400"
-    alt="Top Languages"
-    width="100%"
-  />
-</p>
-
----
-
-## ⚔️ MISSION ACTIVITY
-
-<p align="center">
-  <img
-    src="./assets/github-activity.svg"
-    alt="GitHub Activity"
-    width="100%"
-  />
-</p>
-
----
-
-## 📖 HOKAGE ARCHIVES
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=krishvaghasiya705&theme=github_dark"/>
-</p>
-
----
-
-## 🏅 NINJA ACHIEVEMENTS
-
-<p align="center">
-  <img
-    src="./assets/github-trophies.svg"
-    alt="GitHub Trophies"
-    width="100%"
-  />
-</p>
-
----
-
-## 🎯 SHINOBI PERFORMANCE
-
-```text
-Missions Completed       ████████████████████
-
-Creativity              ████████████████████
-
-Frontend Development    ███████████████████░
-
-Problem Solving         ██████████████████░░
-
-Learning Speed          ████████████████████
-
-Coffee Dependency       ████████████████████
-```
-
----
-
-> 🍥 "The mission log never lies. Every contribution is another step toward Hokage."
-
----
-
-
-# 🐉 CHAKRA DRAGON
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
-
----
-
-# 🍜 NINJA WAY
-
-```text
-╔══════════════════════════════╗
-║                              ║
-║  Train Like A Shinobi        ║
-║  Build Like A Creator        ║
-║  Think Like A Hacker         ║
-║  Play Like A Gamer           ║
-║                              ║
-╚══════════════════════════════╝
-```
-
----
-
-# 🥷 DEVELOPER CLASS
-
-```javascript
-class Krish {
-
-    constructor(){
-
-        this.rank = "Hokage Candidate";
-
-        this.village = "Hidden Leaf";
-
-        this.role = "Frontend Shinobi";
-
-    }
-
-
-    mission(){
-
-        return [
-
-          "Build Amazing Products",
-
-          "Master New Skills",
-
-          "Create Experiences",
-
-          "Never Stop Learning"
-
-        ];
-
-    }
-
-}
-
-const shinobi = new Krish();
-
-shinobi.mission();
-```
-
----
-
-# 🌐 HIDDEN LEAF NETWORK
-
-<p align="center">
+### CONNECT
 
 <a href="https://github.com/krishvaghasiya705">
-<img src="https://skillicons.dev/icons?i=github"/>
+<img src="https://img.shields.io/badge/GitHub-181818?style=flat&logo=github&logoColor=white" />
 </a>
-
 <a href="https://www.linkedin.com/in/krish-vaghasiya-b0a150366/">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-181818?style=flat&logo=linkedin&logoColor=white" />
 </a>
-
 <a href="https://x.com/krish_vagh19933">
-<img src="https://skillicons.dev/icons?i=twitter"/>
+<img src="https://img.shields.io/badge/X-181818?style=flat&logo=x&logoColor=white" />
 </a>
-
 <a href="https://youtube.com/@krish-tv-705">
-<img src="https://skillicons.dev/icons?i=youtube"/>
+<img src="https://img.shields.io/badge/YouTube-181818?style=flat&logo=youtube&logoColor=white" />
 </a>
 
-</p>
+<br/><br/>
 
----
+<sub>Design with intention. Build with purpose.</sub>
 
-# 🍥 FINAL QUOTE
+</div>
 
-> "A shinobi's journey never ends."
-
-> "Every bug is a battle.
-Every project is a mission.
-Every failure is training."
-
----
-
-# 🏮 VILLAGE STATUS
-
-```text
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-STATUS: ONLINE 🟢
-
-RANK: HOKAGE CANDIDATE
-
-CURRENT ARC:
-Building The Future
-
-CHAKRA:
-████████████████████ 100%
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-```
-
----
-
-<p align="center">
-
-🍥 THE WILL OF FIRE CONTINUES 🍥
-
-</p>
-
-
-<p align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:FF7A00,50:F59E0B,100:DC2626&animation=twinkling"/>
-
-</p>
-
----
-
-<p align="center">
-
-⭐ Thanks for visiting my Hidden Leaf Village ⭐
-
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:242424,50:191919,100:101010&height=100&section=footer" width="100%" />
