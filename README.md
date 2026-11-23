@@ -94,13 +94,51 @@ Exploring interaction design, animation, creative coding and ideas through indep
 
 ---
 
+
 <div align="center">
 
-### TECHNOLOGIES
+### TOOLS & EXPERTISE
 
-<img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,tailwind,threejs,nodejs,express,firebase,supabase,git,github,figma,vscode&theme=dark&perline=9" />
+<sub>Design · Development · Creative · Editing</sub>
+
+<br/><br/>
+
+**DESIGN & UI/UX**
+
+<img src="https://skillicons.dev/icons?i=figma,ps,ai&theme=dark" />
+
+<br/><br/>
+
+**FRONTEND & DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,tailwind,threejs&theme=dark" />
+
+<br/><br/>
+
+**BACKEND & DATABASE**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,supabase&theme=dark" />
+
+<br/><br/>
+
+**VIDEO & MOTION**
+
+<img src="https://skillicons.dev/icons?i=ae,pr,blender&theme=dark" />
+
+<br/><br/>
+
+**PHOTO & GRAPHIC EDITING**
+
+<img src="https://skillicons.dev/icons?i=ps,ai,blender&theme=dark" />
+
+<br/><br/>
+
+**TOOLS & WORKFLOW**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,windows&theme=dark" />
 
 </div>
+
 
 ---
 
