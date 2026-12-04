@@ -1,7 +1,8 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101010,50:191919,100:242424&height=200&section=header&text=KRISH%20VAGHASIYA&fontSize=48&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=WEB%20DESIGNER%20%2F%20FRONTEND%20DEVELOPER&descSize=14&descAlignY=65&descColor=A0A0A0" width="100%" />
+<img src="https://capsule-render.vercel.app/api?GITHUB OVERVIEW
+type=waving&color=0:101010,50:191919,100:242424&height=200&section=header&text=KRISH%20VAGHASIYA&fontSize=48&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=WEB%20DESIGNER%20%2F%20FRONTEND%20DEVELOPER&descSize=14&descAlignY=65&descColor=A0A0A0" width="100%" />
 
 <a href="https://github.com/krishvaghasiya705">
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=18&duration=3500&pause=1200&color=9A9A9A&center=true&vCenter=true&width=650&lines=Designing+interfaces.+Building+experiences.;Focused+on+detail%2C+interaction+and+function.;Always+building.+Always+refining." alt="Typing animation" />
@@ -146,13 +147,25 @@ Exploring interaction design, animation, creative coding and ideas through indep
 
 ### GITHUB OVERVIEW
 
-<img src="https://github-readme-stats.vercel.app/api?username=krishvaghasiya705&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" width="48%" />
+<img
+  src="https://github-readme-stats.vercel.app/api?username=krishvaghasiya705&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true"
+  width="48%"
+  alt="GitHub Statistics"
+/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishvaghasiya705&layout=compact&hide_border=true&theme=transparent&langs_count=6" width="48%" />
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishvaghasiya705&layout=compact&hide_border=true&theme=transparent&langs_count=6"
+  width="48%"
+  alt="Most Used Languages"
+/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=krishvaghasiya705&hide_border=true&theme=transparent" width="70%" />
+<img
+  src="https://streak-stats.demolab.com?user=krishvaghasiya705&hide_border=true&theme=transparent"
+  width="70%"
+  alt="GitHub Contribution Streak"
+/>
 
 </div>
 
@@ -162,7 +175,11 @@ Exploring interaction design, animation, creative coding and ideas through indep
 
 ### CONTRIBUTION ACTIVITY
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=krishvaghasiya705&bg_color=00000000&color=888888&line=999999&point=FFFFFF&area=true&area_color=777777&hide_border=true" width="100%" />
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=krishvaghasiya705&bg_color=00000000&color=888888&line=999999&point=FFFFFF&area=true&area_color=777777&hide_border=true"
+  width="100%"
+  alt="GitHub Contribution Activity"
+/>
 
 </div>
 
