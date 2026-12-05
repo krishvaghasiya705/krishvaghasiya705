@@ -1,8 +1,7 @@
-
+ 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?GITHUB OVERVIEW
-type=waving&color=0:101010,50:191919,100:242424&height=200&section=header&text=KRISH%20VAGHASIYA&fontSize=48&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=WEB%20DESIGNER%20%2F%20FRONTEND%20DEVELOPER&descSize=14&descAlignY=65&descColor=A0A0A0" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101010,50:191919,100:242424&height=200&section=header&text=KRISH%20VAGHASIYA&fontSize=48&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=WEB%20DESIGNER%20%2F%20FRONTEND%20DEVELOPER&descSize=14&descAlignY=65&descColor=A0A0A0" width="100%" />
 
 <a href="https://github.com/krishvaghasiya705">
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=18&duration=3500&pause=1200&color=9A9A9A&center=true&vCenter=true&width=650&lines=Designing+interfaces.+Building+experiences.;Focused+on+detail%2C+interaction+and+function.;Always+building.+Always+refining." alt="Typing animation" />
@@ -95,7 +94,6 @@ Exploring interaction design, animation, creative coding and ideas through indep
 
 ---
 
-
 <div align="center">
 
 ### TOOLS & EXPERTISE
@@ -140,7 +138,6 @@ Exploring interaction design, animation, creative coding and ideas through indep
 
 </div>
 
-
 ---
 
 <div align="center">
@@ -148,17 +145,13 @@ Exploring interaction design, animation, creative coding and ideas through indep
 ### GITHUB OVERVIEW
 
 <a href="https://gitshine.com/stats/krishvaghasiya705">
-  <img
-    src="https://gitshine.com/card/krishvaghasiya705?theme=night"
-    width="90%"
-    alt="GitHub Overview"
-  />
+<img src="https://gitshine.com/card/krishvaghasiya705?theme=night" width="90%" alt="GitHub Overview" />
 </a>
 
 </div>
 
-
 ---
+
 <div align="center">
 
 ### BEYOND THE CODE
@@ -193,14 +186,13 @@ Exploring interaction design, animation, creative coding and ideas through indep
 
 <br/>
 
-<sub>DESIGN WITH INTENTION &nbsp;·&nbsp; BUILD WITH PURPOSE &nbsp;·&nbsp; NEVER STOP EXPLORING</sub>
+<sub>DESIGN WITH INTENTION · BUILD WITH PURPOSE · NEVER STOP EXPLORING</sub>
 
 <br/><br/>
 
 </div>
+
 ---
-
-
 
 <div align="center">
 
