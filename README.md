@@ -147,17 +147,13 @@ Exploring interaction design, animation, creative coding and ideas through indep
 
 ### GITHUB OVERVIEW
 
-<img src="https://github-readme-stats-git-master-krish-teams-projects.vercel.app/api?username=krishvaghasiya705&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" width="48%" alt="GitHub Statistics" />
-
-<img src="https://github-readme-stats-git-master-krish-teams-projects.vercel.app/api/top-langs/?username=krishvaghasiya705&layout=compact&hide_border=true&theme=transparent&langs_count=6" width="48%" alt="Most Used Languages" />
-
-<br/><br/>
-
-<img
-  src="https://streak-stats.demolab.com?user=krishvaghasiya705&hide_border=true&theme=transparent"
-  width="70%"
-  alt="GitHub Contribution Streak"
-/>
+<a href="https://gitshine.com/stats/krishvaghasiya705">
+  <img
+    src="https://gitshine.com/card/krishvaghasiya705?theme=night"
+    width="90%"
+    alt="GitHub Overview"
+  />
+</a>
 
 </div>
 
