@@ -163,11 +163,49 @@ Exploring interaction design, animation, creative coding and ideas through indep
 
 ### CONTRIBUTION ACTIVITY
 
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=krishvaghasiya705&bg_color=00000000&color=888888&line=999999&point=FFFFFF&area=true&area_color=777777&hide_border=true"
-  width="100%"
-  alt="GitHub Contribution Activity"
-/>
+
+---
+<div align="center">
+
+### BEYOND THE CODE
+
+<br/>
+
+<table width="100%" border="0">
+<tr>
+<td align="center" width="33%">
+
+**01 / DESIGN**
+
+<sub>Creating meaningful interfaces with attention to detail.</sub>
+
+</td>
+<td align="center" width="33%">
+
+**02 / DEVELOP**
+
+<sub>Turning ideas into functional digital experiences.</sub>
+
+</td>
+<td align="center" width="33%">
+
+**03 / EXPLORE**
+
+<sub>Experimenting with new technologies and possibilities.</sub>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<sub>DESIGN WITH INTENTION &nbsp;·&nbsp; BUILD WITH PURPOSE &nbsp;·&nbsp; NEVER STOP EXPLORING</sub>
+
+<br/><br/>
+
+</div>
+---
+
 
 </div>
 
