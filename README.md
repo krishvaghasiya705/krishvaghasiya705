@@ -198,23 +198,37 @@ Exploring interaction design, animation, creative coding and ideas through indep
 
 ### CONNECT
 
+
+---
+
+<div align="center">
+
+### LET'S CONNECT
+
+<br/>
+
 <a href="https://github.com/krishvaghasiya705">
-<img src="https://img.shields.io/badge/GitHub-181818?style=flat&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/krish-vaghasiya-b0a150366/">
-<img src="https://img.shields.io/badge/LinkedIn-181818?style=flat&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://x.com/krish_vagh19933">
-<img src="https://img.shields.io/badge/X-181818?style=flat&logo=x&logoColor=white" />
+<img src="https://img.shields.io/badge/X-181818?style=for-the-badge&logo=x&logoColor=white" />
 </a>
 <a href="https://youtube.com/@krish-tv-705">
-<img src="https://img.shields.io/badge/YouTube-181818?style=flat&logo=youtube&logoColor=white" />
+<img src="https://img.shields.io/badge/YouTube-181818?style=for-the-badge&logo=youtube&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<sub>Design with intention. Build with purpose.</sub>
+<sub>DESIGN WITH INTENTION. BUILD WITH PURPOSE.</sub>
+
+<br/>
+
+<sub>© 2026 KRISH VAGHASIYA · BUILT WITH CURIOSITY.</sub>
+
+<br/><br/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:242424,50:191919,100:101010&height=100&section=footer" width="100%" />
