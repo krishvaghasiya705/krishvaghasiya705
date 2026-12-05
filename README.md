@@ -157,12 +157,6 @@ Exploring interaction design, animation, creative coding and ideas through indep
 
 </div>
 
----
-
-<div align="center">
-
-### CONTRIBUTION ACTIVITY
-
 
 ---
 <div align="center">
@@ -206,10 +200,6 @@ Exploring interaction design, animation, creative coding and ideas through indep
 </div>
 ---
 
-
-</div>
-
----
 
 <div align="center">
 
